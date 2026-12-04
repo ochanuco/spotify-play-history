@@ -9,7 +9,7 @@ decision-makers:
 
 ## 要約
 
-データを GCP の BigQuery に貯める構成で、10 分ごとの取得をどこで動かすかに対して、Cloudflare Worker の cron で取得から insertAll までを行う案を選び、Cloud Functions を Cloud Scheduler で起動する案と、Worker から Function を呼ぶ案を退けた。Cloud Scheduler の枠を使わず、取得の仕組みを 1 か所にまとめるためで、長く使う SA の鍵を持つことは受け入れる。
+データを GCP の BigQuery に貯める構成で、10 分ごとの取得をどこで動かすかに対して、Cloudflare Worker の cron で取得から insertAll までを行う案を選んだ。Cloud Functions を Cloud Scheduler で起動する案と、Worker から Function を呼ぶ案を退けた。理由は、Cloud Scheduler の枠を使わず、取得の仕組みを 1 か所にまとめるためで、長く使う SA の鍵を持つことは受け入れる。
 
 ## 背景と課題
 
